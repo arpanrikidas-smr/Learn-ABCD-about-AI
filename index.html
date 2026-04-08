@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABCD of AI - AI Learning Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav" id="topNav">
+        <div class="top-nav-container">
+            <div class="logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">ABCD of AI</span>
+            </div>
+            
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="top-nav-menu" id="topNavMenu">
+                <li><a href="#home" class="top-nav-link active" data-section="home">🏠 Home</a></li>
+                <li><a href="#learning" class="top-nav-link" data-section="learning">📚 Learning</a></li>
+                <li><a href="#news" class="top-nav-link" data-section="news">📰 News</a></li>
+                <li><a href="#about" class="top-nav-link" data-section="about">ℹ️ About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="app-container">
+        
+        <!-- Sidebar Navigation (Only visible in Learning section) -->
+        <aside class="sidebar" id="sidebar" role="navigation" aria-label="Learning navigation">
+            <div class="sidebar-header">
+                <h2 class="sidebar-title">📚 Learning Path</h2>
+                <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">
+                    <span>&times;</span>
+                </button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-list" id="navList">
+                    <!-- Navigation items will be dynamically generated -->
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p class="sidebar-footer-text">ABCD of AI</p>
+                <p class="sidebar-footer-tagline">Anyone Builds Clever Delegates</p>
+            </div>
+        </aside>
+
+        <!-- Overlay for mobile sidebar -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- Header with hamburger menu (only visible in Learning section) -->
+            <header class="content-header" id="contentHeader">
+                <button class="hamburger-menu" id="hamburgerMenu" aria-label="Open sidebar" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="breadcrumb" id="breadcrumb">
+                    <span>Home</span>
+                </div>
+            </header>
+
+            <!-- Dynamic Content Container -->
+            <article class="content-body" id="contentBody">
+                <!-- Content will be dynamically loaded here -->
+            </article>
+
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
